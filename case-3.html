@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Кейс МСУ — проблема, решение, результат</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="background-orbs" aria-hidden="true">
+      <div class="orb orb--1"></div>
+      <div class="orb orb--2"></div>
+      <div class="orb orb--3"></div>
+    </div>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="index.html" aria-label="На главную">
+          <img
+            class="brand__logo"
+            src="logo.svg"
+            alt="42px"
+          />
+        </a>
+        <nav class="topbar__nav" aria-label="Навигация">
+          <a class="toplink" href="index.html">На главную</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="case">
+        <div class="container">
+          <div class="case__header">
+            <h1 class="case__title">Делаем задачи 1С удобными</h1>
+            <p class="case__lead">Снимаем трение между задачами и исполнением — чтобы решения принимались быстрее</p>
+          </div>
+
+          <section class="glass-block case-block">
+            <h2 class="case__section-title">Проблема</h2>
+            <ul class="case-list">
+              <li>Задачи в 1С, а сотрудники во внутрикорпоративном портале</li>
+              <li>Неудобный интерфейс 1С не нравится сотрудникам</li>
+              <li>В 1С приходится заходить отдельно, сотрудники делают это с неохотой, из-за чего задачи берутся в работу с задержкой и время фактического выполнения может отличаться от времени выполнения в 1С</li>
+              <li>Неудобный интерфейс влияет на эффективность выполнения задач, время согласования и эмоциональное состояние сотрудников</li>
+              <li>Цитата: "1С это просто ужас!"</li>
+            </ul>
+          </section>
+
+          <div class="accordion">
+            <details class="acc-item">
+              <summary>Решение</summary>
+              <div class="acc-body">
+                <ul class="case-list case-list--inside">
+                  <li>Встроим задачи из 1С туда, где пользователям будет удобно их видеть: в корпоративный портал</li>
+                  <li>Единая точка входа для всех задач и согласований</li>
+                  <li>работа без переходов между системами</li>
+                  <li>привычный интерфейс для сотрудников</li>
+                  <li>вся логика и данные остаются в 1С.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="acc-item">
+              <summary>Результат</summary>
+              <div class="acc-body">
+                <ul class="case-list case-list--inside">
+                  <li>Работать с задачами стало удобнее и приятнее, а их выполнение стало эффективнее</li>
+                  <li>Пользователям больше не надо переходить из одной системы в другую, ждать загрузки 1С. Решения принимаются быстрее, процессы не тормозят работу проектов, люди не испытывают раздражения от непонятных интерфейсов 1С.</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <section class="glass-block case-block">
+            <h2 class="case__section-title">Важное</h2>
+            <p class="case__text">
+              Мы не просто "интегрировали 1С". Мы с одной стороны нивелировали негативный эффект от наличия узкого места в бизнес-коммуникации, а с другой - сделали опыт сотрудников более приятным и легким, сохранив их время для решения задач.
+            </p>
+          </section>
+
+          <details class="acc-item">
+            <summary>Как мы это сделали?</summary>
+            <div class="acc-body">
+              <p>
+                Когда мы начали разбираться, стало очевидно: компания теряет скорость не из-за сложности задач, а из-за банального сопротивления системе --- сотрудники просто избегали 1С, потому что работать в ней неудобно. В итоге задачи зависали, согласования тормозились, а проекты теряли темп. Мы не стали менять ядро учёта --- оставили всю логику в 1С, но вынесли задачи и согласования в корпоративный портал, где людям действительно комфортно работать. В результате задачи начали браться в работу сразу, без задержек и «принуждения», согласования ускорились, а команды перестали терять время на лишние переходы. Осязаемый эффект --- рост скорости выполнения задач и принятия решений без увеличения нагрузки и без внедрения новой системы: просто убрали трение, которое ежедневно стоило компании времени и денег.
+              </p>
+            </div>
+          </details>
+
+          <section class="feedback glass-card">
+            <div class="feedback__top">
+              <h2 class="feedback__title">Обратная связь</h2>
+              <p class="feedback__hint">Опишите запрос — мы напишем вам в Telegram.</p>
+            </div>
+
+            <form class="feedback__form telegram-form js-telegram-form" aria-label="Форма обратной связи">
+              <div class="field">
+                <label for="message3">Ваш запрос</label>
+                <textarea id="message3" name="message" rows="6" required placeholder="Например: хотим вынести задачи и согласования из 1С в портал, чтобы люди быстрее брали в работу…"></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn" type="submit">Отправить</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

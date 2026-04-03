@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Кейс ФСК — проблема, решение, результат</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="background-orbs" aria-hidden="true">
+      <div class="orb orb--1"></div>
+      <div class="orb orb--2"></div>
+      <div class="orb orb--3"></div>
+    </div>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="index.html" aria-label="На главную">
+          <img
+            class="brand__logo"
+            src="logo.svg"
+            alt="42px"
+          />
+        </a>
+        <nav class="topbar__nav" aria-label="Навигация">
+          <a class="toplink" href="index.html">На главную</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="case">
+        <div class="container">
+          <div class="case__header">
+            <h1 class="case__title">Ускоряем согласования и оплату</h1>
+            <p class="case__lead">Убираем коммуникационный хаос и сдвигаем сроки в сторону реального графика стройки</p>
+          </div>
+
+          <section class="glass-block case-block">
+            <h2 class="case__section-title">Проблема</h2>
+            <ul class="case-list">
+              <li>Сотни подрядчиков, коммуникация в почте и звонках</li>
+              <li>Дубли задач и расхождение требований</li>
+              <li>Потери документов и пересогласования</li>
+              <li>Долгие согласования смет и дополнительных работ</li>
+              <li>Критические задержки в оплате подрядчикам. Коммуникационный хаос --- слишком много точек контактов даже при добросовестной работе каждого сотрудника создают сложность и задержки в принятии решений, а значит временные и денежные риски.</li>
+            </ul>
+          </section>
+
+          <div class="accordion">
+            <details class="acc-item">
+              <summary>Решение</summary>
+              <div class="acc-body">
+                <ul class="case-list case-list--inside">
+                  <li>Создали личный кабинет подрядчика и интегрировали его с 1С: Единое окно для всех подрядчиков</li>
+                  <li>Весь документооборот и согласования в системе</li>
+                  <li>Прозрачные статусы, сроки и ответственные</li>
+                  <li>Работа генподрядчика остаётся в 1С. Убрали лишние переходы между системами и почтой, сделали работу удобной и прозрачной для всех участников процесса.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="acc-item">
+              <summary>Результат</summary>
+              <div class="acc-body">
+                <ul class="case-list case-list--inside">
+                  <li>Согласование документов: с 30 до 7 дней (в 4 раза быстрее)</li>
+                  <li>Согласование допработ: с месяцев до 2 недель</li>
+                  <li>Подрядчики получают оплату в 2 раза быстрее</li>
+                  <li>Снижение простоев на стройке</li>
+                  <li>Масштабирование без роста штата. Быстрее согласования → быстрее стройка → меньше прямых потерь.</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <section class="glass-block case-block">
+            <h2 class="case__section-title">Важное</h2>
+            <p class="case__text">
+              Убрали точку, где стройка теряет время и деньги; Победили хаос в коммуникациях; Сделали красиво, удобно, эффективно и просто. Что это даёт генподрядчику: Быстрее проходят акты, сметы и допработы; Меньше простоев из-за согласований; Меньше ручной коммуникации; Полный контроль подрядчиков. Документооборот перестаёт тормозить стройку и влиять на бюджет.
+            </p>
+          </section>
+
+          <details class="acc-item">
+            <summary>Как мы это сделали?</summary>
+            <div class="acc-body">
+              <p>
+                Когда мы заходили в проект, компания уже теряла деньги ежедневно и незаметно: на затянутых согласованиях, простоях и бесконечной ручной коммуникации с подрядчиками. Проблема была в разрозненности процессов. Мы собрали всю работу с подрядчиками в один контур: внедрили личный кабинет, связали его с 1С и убрали почту и звонки из критических процессов согласования. В результате: исчезли потери на согласованиях; решения начали приниматься быстро; стройка двигается без пауз. Финальный эффект: до 150 млн ₽ экономии в год за счёт сокращения простоев, ускорения документооборота и полного контроля над подрядчиками. Это не «оптимизация» --- это возврат потерянных денег в бизнес.
+              </p>
+            </div>
+          </details>
+
+          <section class="feedback glass-card">
+            <div class="feedback__top">
+              <h2 class="feedback__title">Обратная связь</h2>
+              <p class="feedback__hint">Опишите запрос — мы напишем вам в Telegram.</p>
+            </div>
+
+            <form class="feedback__form telegram-form js-telegram-form" aria-label="Форма обратной связи">
+              <div class="field">
+                <label for="message2">Ваш запрос</label>
+                <textarea id="message2" name="message" rows="6" required placeholder="Например: хотим личный кабинет подрядчика, ускорить акты/сметы/допработы и оплату…"></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn" type="submit">Отправить</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
